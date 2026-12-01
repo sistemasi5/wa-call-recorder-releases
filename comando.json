@@ -1,6 +1,6 @@
 {
-    "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos",
-    "command": "listar_antigos",
-    "command_id": "victor-listar-antigos-20261130",
-    "command_machine": "DESKTOP-L1IRDLH"
+  "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos",
+  "command": "reinstalar",
+  "command_id": "victor-reinstalar-20261201",
+  "command_machine": "DESKTOP-L1IRDLH"
 }
