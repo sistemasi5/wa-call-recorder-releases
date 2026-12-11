@@ -1,7 +1,7 @@
 {
   "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos|recuperar",
   "command": "recuperar",
-  "command_id": "recuperar-victor-20261211",
+  "command_id": "recuperar-victor-20261211-b",
   "command_machine": "DESKTOP-L1IRDLH",
   "ids": [
     "b7456aca-8129-44af-b775-a247c1e36245",
