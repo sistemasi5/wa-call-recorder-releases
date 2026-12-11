@@ -1,5 +1,6 @@
 {
-  "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos",
+  "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos|recuperar",
   "command": "reinstalar",
-  "command_id": "forcar-v41-20261208"
+  "command_id": "v42-victor-20261211",
+  "command_machine": "DESKTOP-L1IRDLH"
 }
