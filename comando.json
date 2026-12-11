@@ -1,16 +1,6 @@
 {
   "_ajuda": "command=reinstalar|launcher|apagar|listar_antigos|limpar_antigos|recuperar",
-  "command": "recuperar",
-  "command_id": "recuperar-victor-20261211-c",
-  "command_machine": "DESKTOP-L1IRDLH",
-  "ids": [
-    "b7456aca-8129-44af-b775-a247c1e36245",
-    "ae72b972-f497-4746-b69f-0502956a4e1b",
-    "31b52c12-d2f8-47ec-859e-f4088a775d1d",
-    "eb87e8c1-7df5-43d8-8f76-7940909df06f",
-    "0cfff84a-59a9-4419-a4e4-73e1241b9d87",
-    "9e549bf7-a160-4fd2-bab5-9967dd0d053c",
-    "ce23c9da-a87b-422d-b2de-7852c3fd28c9",
-    "edb53d00-2460-4ac7-b304-5e37902a8a25"
-  ]
+  "command": "reinstalar",
+  "command_id": "v44-victor-20261211",
+  "command_machine": "DESKTOP-L1IRDLH"
 }
